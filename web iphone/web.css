@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    text-decoration: none;
+}
+
+body{
+    font-family: sans-serif;
+    text-align: center;
+    color: black;
+
+    overflow-x: hidden;
+
+}
+nav{
+    position: fixed;
+    width: 100%;
+    background-color: rgb(39, 45, 45);
+    backdrop-filter: blur(15px);
+    z-index: 10;
+}
+
+.nav-content{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 12px;
+    align-items: center;
+}
+
+.nav-content a{
+    color: #ccc;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.hero{
+    padding-top: 70px;
+    background-color: #000000;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.hero img{
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 20px;
+}
+.hero a{
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    position: absolute;
+    top: 550px;
+   
+    left: 50%;
+    transform: translate(-50%, 50%);
+}
+
+
+.iphone-e h1{
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+.iphone-e{
+    font-size: 24px;
+    color: black;
+    
+    
+    position: relative;
+}
+
+.text-17e {
+    position: absolute;
+
+    top: 150px;
+    left: 50%;
+
+    transform: translate(-50%,-50%);
+}
+
+
+.e-content{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    position: relative;
+}
+.e-content a{
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+.iphone-e .e-content .lightblue{
+    background-color: #0071e3;
+    color: white;
+}
+.img-17e{
+   display: flex;
+   justify-content: center;
+   width: 100%;
+}
+
+
+.macbook{
+    margin-top: 10px;
+    position: relative;
+}
+.macbook h1{
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+
+.macbook-text {
+    gap: 10px;
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translate(-50%, 50%);
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.macbook-text a{
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+
+    background-color: #0071e3;
+    color: white;
+
+    width: 150px;
+
+}
+.macbook .mac-content .MAC{
+    background-color: #0071e3;
+    color: white;
+}
+.mac-img{
+    display: flex;
+    justify-content: center;
+}
+
+.katalog{
+    width: 100vw;
+    min-height: 100vh;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.katalog-con{
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.katalog-text {
+    position: absolute;
+    top: 40px;
+
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-wrap {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-wrap a:nth-child(2) {
+    width: 80px;
+    color: blue;
+    border: 2px solid blue;
+    background-color: white;
+}
+
+.katalog-text a{
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    margin-top: 10px;
+    width: 150px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.katalog-text h1{
+    font-size: 30px;
+}
+
+footer{
+    width: 100%;
+    padding: 80px 20px;
+    font-size: 40px;
+    display: flex;
+    
+    justify-content: space-evenly;
+    flex-direction: column;
+
+    gap: 40px;
+}
+
+.text-wrap {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: start;
+
+    padding: 0 80px;
+}
+
+.text-wrap h1 {
+    font-size: 19px;
+}
+
+.text-wrap p {
+    font-size: 15px;
+    text-align: left;
+}
+
+.con-wrap {
+    width: 100%;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+.con-1 h1{
+    font-size: 18px;
+}
+
+.con-1 p {
+    font-size: 15px;
+}
